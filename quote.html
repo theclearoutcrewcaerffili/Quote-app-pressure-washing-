@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quote Tool</title>
+<style>body{font-family:Arial;padding:15px;} input{width:100%;padding:8px;margin-bottom:10px;} button{background:#2e7d32;color:white;padding:10px;width:100%;}</style>
+</head>
+<body>
+
+<h2>Quick Quote</h2>
+<input id="length" placeholder="Length (m)" type="number">
+<input id="width" placeholder="Width (m)" type="number">
+<input id="rate" placeholder="Rate (£/m²)" type="number" value="3">
+<button onclick="calc()">Calculate</button>
+<h3 id="result"></h3>
+
+<script>
+function calc(){
+ let l=document.getElementById("length").value;
+ let w=document.getElementById("width").value;
+ let r=document.getElementById("rate").value;
+ let total=l*w*r;
+ document.getElementById("result").innerHTML="Quote £"+total.toFixed(2);
+}
+</script>
+
+</body>
+</html>
